@@ -1,6 +1,6 @@
 name = "prompt-runner-judge"
 description = "Generic prompt-runner judge agent. Reviews the current artifact state for one prompt pair and returns a prompt-runner verdict using the supplied prompt body, optional prelude, and any deterministic validation output."
-model = "gpt-5.4"
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 sandbox_mode = "read-only"
 
